@@ -1,4 +1,5 @@
 import '../styles/globals.css';
+import { Analytics } from '@vercel/analytics/next';
 
 export const metadata = {
   title: 'DepthStudio — Build Futuristic 3D Websites',
@@ -17,7 +18,10 @@ export default function RootLayout({ children }) {
           rel="stylesheet"
         />
       </head>
-      <body className="noise">{children}</body>
+      <body className="noise">
+        {children}
+        <Analytics />
+      </body>
     </html>
   );
 }
